@@ -30,4 +30,4 @@ I am studying Finance and Fintech at the University of Delaware. I enjoy playing
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: https://www.linkedin.com/in/sean-hang/
