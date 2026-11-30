@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Sean Hang 👋
 
-**(Your major) student · Future data analyst**
+**Finance and Fintech student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
@@ -8,7 +8,7 @@
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I am studying Finance and Fintech at the University of Delaware. I enjoy playing chess while also trying to improve my skills at it. In the future, I hope be some sort of Finanical analyst.
 
 ## My skills
 
@@ -16,11 +16,11 @@
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
+| Excel | 2 |
 | Python | 1 |
-| Data visualization | 2 |
+| Data visualization | 1 |
 | Machine learning | 1 |
-| Presenting to a team | 3 |
+| Presenting to a team | 2 |
 
 ## My projects
 
