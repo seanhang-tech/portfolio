@@ -11,6 +11,17 @@
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
 I am studying Finance and Fintech at the University of Delaware. I enjoy playing chess while also trying to improve my skills at it. In the future, I hope be some sort of Finanical analyst.
 
+## My skills
+
+<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
+
+| Skill | My level (1–5) |
+| --- | --- |
+| Excel | 2 |
+| Python | 1 |
+| Data visualization | 1 |
+| Machine learning | 1 |
+| Presenting to a team | 2 |
 
 ## My projects
 
