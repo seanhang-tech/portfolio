@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  BEFORE PUBLISHING:
+  1. Replace "Your Name" (3 places: title, header, footer). Your résumé text has no name.
+  2. Replace the LinkedIn href="#" in Contact. Your résumé has no LinkedIn link.
+  3. Complete the photo link. It currently ends at /assets/ with no image ID.
+  4. Check the Maman dates. The résumé says "October 2024 - September 2024", so only "Fall 2024" is shown.
+  5. Check your major. The résumé says Finance and Fintech, not Business Analytics, so the résumé is followed.
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Data Analyst Portfolio</title>
+<style>
+  :root {
+    --navy: #17324d;
+    --blue: #2f6690;
+    --pale: #e8f0f6;
+    --bg: #f6f8fa;
+    --card: #ffffff;
+    --text: #263442;
+    --muted: #5d6b79;
+    --line: #dde4ea;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-wrap: break-word;
+  }
+  .wrap { width: 100%; max-width: 920px; margin: 0 auto; padding: 0 20px; }
+
+  header {
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+    color: #fff;
+    padding: 64px 0;
+  }
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  h1 { font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.15; margin-bottom: 14px; }
+  .headline { font-size: 1.15rem; color: #dbe8f3; max-width: 520px; }
+  .photo {
+    width: 190px;
+    height: 190px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgba(255,255,255,0.85);
+    background: var(--pale);
+    color: var(--navy);
+    text-align: center;
+    line-height: 180px;
+    font-size: 0.9rem;
+    overflow: hidden;
+  }
+
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  h2 { color: var(--navy); font-size: 1.6rem; margin-bottom: 24px; }
+  h2::after {
+    content: "";
+    display: block;
+    width: 44px;
+    height: 4px;
+    margin-top: 6px;
+    border-radius: 2px;
+    background: var(--blue);
+  }
+  h3 { color: var(--navy); font-size: 1.1rem; }
+  .group-title { color: var(--navy); margin: 32px 0 16px; font-size: 1.25rem; }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 16px;
+  }
+  .top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; }
+  .date { color: var(--muted); font-size: 0.9rem; }
+  .role { color: var(--blue); font-weight: 600; margin-bottom: 10px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .detail { margin-top: 8px; }
+
+  .skill-group { margin-bottom: 22px; }
+  .skill-group h3 { margin-bottom: 10px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
+  .tags li {
+    background: var(--pale);
+    color: var(--navy);
+    padding: 7px 15px;
+    border-radius: 999px;
+    font-size: 0.92rem;
+    font-weight: 500;
+    margin: 0;
+  }
+
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .project {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    min-height: 120px;
+    text-decoration: none;
+    margin: 0;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  }
+  .project:hover, .project:focus-visible {
+    transform: translateY(-3px);
+    border-color: var(--blue);
+    box-shadow: 0 10px 24px rgba(23,50,77,0.12);
+  }
+  .arrow { color: var(--blue); font-size: 1.5rem; }
+
+  .button {
+    display: inline-block;
+    background: var(--navy);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 8px;
+  }
+  .button:hover { background: var(--blue); }
+  a:focus-visible { outline: 3px solid #7fb0d6; outline-offset: 3px; }
+
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 28px 20px; }
+
+  @media (max-width: 640px) {
+    header { padding: 44px 0; }
+    .hero { flex-direction: column-reverse; text-align: center; gap: 24px; }
+    .photo { width: 150px; height: 150px; line-height: 140px; }
+    section { padding: 36px 0; }
+    .card { padding: 20px; }
+    .projects { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <div>
+      <h1>Your Name</h1>
+      <p class="headline">Finance and Fintech student at the University of Delaware pursuing a data analyst role</p>
+    </div>
+    <img class="photo" src="https://github.com/user-attachments/assets/" alt="Profile photo">
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <div class="wrap">
+      <h2>About Me</h2>
+      <p>I am a Finance and Fintech double major in the University of Delaware Honors College with a 3.94 GPA. My experience includes researching Dallas demographics for a class consulting project with Maman and placing in the top 5 of 200 participants in a stock market simulation. I am seeking a data analyst job where I can build on my research, Excel and programming skills.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+
+      <article class="card">
+        <div class="top">
+          <h3>Maman (Class Consulting Project)</h3>
+          <span class="date">Fall 2024 · Newark, Delaware</span>
+        </div>
+        <p class="role">Customer Demographic Analysis · Basics of Business 110</p>
+        <ul>
+          <li>Researched local demographics in Dallas, Texas to help Maman expand into the Dallas market</li>
+          <li>Identified key patterns in Dallas demographics to match with Maman's customer demographics</li>
+          <li>Created a visual report to present findings to the class and a Maman marketing representative</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>The Stock Market Game</h3>
+          <span class="date">Feb 2024 – May 2024 · Newark, Delaware</span>
+        </div>
+        <p class="role">Investor Simulator</p>
+        <ul>
+          <li>Acted as an investor in UD's stock market simulation</li>
+          <li>Invested $100,000 in the simulation</li>
+          <li>Researched companies to invest in</li>
+          <li>Placed in the top 5 out of 200 participants</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>Delaware First Tech Challenge</h3>
+          <span class="date">Aug 2013 – Jun 2021 · Newark, Delaware</span>
+        </div>
+        <p class="role">Coder</p>
+        <ul>
+          <li>Participated in numerous state robotics competitions</li>
+          <li>Helped build programs for the robotics team</li>
+          <li>Learned different aspects of teamwork, research and robotics</li>
+        </ul>
+      </article>
+
+      <h3 class="group-title">Campus Involvement</h3>
+
+      <article class="card">
+        <div class="top">
+          <h3>Delaware Consulting Club</h3>
+          <span class="date">Feb 2025 – Present · Newark, Delaware</span>
+        </div>
+        <p class="role">Member</p>
+        <ul>
+          <li>Apply critical thinking to analyze complex business scenarios</li>
+          <li>Work effectively in a team to deliver project outcomes</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>Vietnamese Student Association</h3>
+          <span class="date">Feb 2025 – Present · Newark, Delaware</span>
+        </div>
+        <p class="role">Member</p>
+        <ul>
+          <li>Engage with members in club activities involving Vietnamese traditions</li>
+          <li>Embrace Vietnamese culture by celebrating traditional holidays and enjoying local cuisine</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <article class="card">
+        <div class="top">
+          <h3>University of Delaware, Honors College</h3>
+          <span class="date">May 2028 · Newark, DE</span>
+        </div>
+        <p class="role">Lerner College of Business &amp; Economics</p>
+        <p>Bachelor of Science, Double Major: Finance and Fintech</p>
+        <p class="detail"><strong>GPA:</strong> 3.94</p>
+        <p><strong>Dean's List:</strong> Fall 2024, Spring 2025</p>
+        <p class="detail"><strong>Relevant Coursework:</strong> Basics of Business, Introduction to Microeconomics, Business Computing: Tools and Concepts, Introduction to Macroeconomics</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skill-group">
+        <h3>Programming (Semi-Proficient)</h3>
+        <ul class="tags">
+          <li>HTML</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Microsoft Excel (Semi-Proficient)</h3>
+        <ul class="tags">
+          <li>VLOOKUP</li>
+          <li>Pivot Tables</li>
+          <li>Power Query</li>
+          <li>Logical Functions</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <ul class="tags">
+          <li>Vietnamese (Professional Working Proficiency)</li>
+          <li>Spanish (Limited Working Proficiency)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <a class="card project" href="projects/project-1.html">
+          <h3>My first project</h3>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="card project" href="projects/project-2.html">
+          <h3>My second project</h3>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <a class="button" href="#">LinkedIn</a>
+    </div>
+  </section>
+</main>
+
+<footer>Your Name</footer>
+
+</body>
+</html>
